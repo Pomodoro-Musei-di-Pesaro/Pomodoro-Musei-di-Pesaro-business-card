@@ -2,8 +2,8 @@
   {
     "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaro-business-card/blob/main/README.md",
     "title": "/blob/main/README.md",
-    "count": 6,
-    "uniques": 6
+    "count": 3,
+    "uniques": 3
   },
   {
     "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaro-business-card/blob/main/SUPPORT.md",
@@ -24,26 +24,14 @@
     "uniques": 2
   },
   {
-    "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaro-business-card",
-    "title": "Overview",
-    "count": 1,
-    "uniques": 1
+    "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaro-business-card/blob/main/SECURITY.md",
+    "title": "/blob/main/SECURITY.md",
+    "count": 2,
+    "uniques": 2
   },
   {
-    "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaro-business-card/actions/workflows/LaTeX_Action.yml",
-    "title": "/actions/workflows/LaTeX_Action.yml",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaro-business-card/blob/main/CONTRIBUTING.md",
-    "title": "/blob/main/CONTRIBUTING.md",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaro-business-card/commits/main/README.md",
-    "title": "/commits/main/README.md",
+    "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaro-business-card/commits/main",
+    "title": "/commits/main",
     "count": 1,
     "uniques": 1
   },
