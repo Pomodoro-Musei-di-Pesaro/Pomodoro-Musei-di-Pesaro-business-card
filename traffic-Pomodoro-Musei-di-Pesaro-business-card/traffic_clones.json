@@ -6013,14 +6013,14 @@
       "uniques": 13
     },
     {
-      "timestamp": "2026-11-22T00:00:00Z",
-      "count": 19,
-      "uniques": 12
-    },
-    {
       "timestamp": "2026-11-23T00:00:00Z",
       "count": 16,
       "uniques": 10
+    },
+    {
+      "timestamp": "2026-11-22T00:00:00Z",
+      "count": 19,
+      "uniques": 12
     },
     {
       "timestamp": "2026-11-24T00:00:00Z",
