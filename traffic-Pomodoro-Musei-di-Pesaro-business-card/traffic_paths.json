@@ -1,13 +1,13 @@
 [
   {
-    "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaro-business-card/blob/main/README.md",
-    "title": "/blob/main/README.md",
-    "count": 3,
-    "uniques": 3
-  },
-  {
     "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaro-business-card/blob/main/SECURITY.md",
     "title": "/blob/main/SECURITY.md",
+    "count": 4,
+    "uniques": 4
+  },
+  {
+    "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaro-business-card/blob/main/README.md",
+    "title": "/blob/main/README.md",
     "count": 3,
     "uniques": 3
   },
@@ -24,12 +24,6 @@
     "uniques": 2
   },
   {
-    "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaro-business-card/actions",
-    "title": "/actions",
-    "count": 1,
-    "uniques": 1
-  },
-  {
     "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaro-business-card/commits/main",
     "title": "/commits/main",
     "count": 1,
@@ -38,6 +32,12 @@
   {
     "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaro-business-card/graphs/commit-activity",
     "title": "/graphs/commit-activity",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaro-business-card/graphs/contributors",
+    "title": "/graphs/contributors",
     "count": 1,
     "uniques": 1
   },
