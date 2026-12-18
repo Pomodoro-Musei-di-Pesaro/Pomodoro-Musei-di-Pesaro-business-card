@@ -6,20 +6,14 @@
     "uniques": 4
   },
   {
-    "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaro-business-card/blob/main/CITATION.cff",
-    "title": "/blob/main/CITATION.cff",
-    "count": 1,
-    "uniques": 1
-  },
-  {
     "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaro-business-card/blob/main/CODE_OF_CONDUCT.md",
     "title": "/blob/main/CODE_OF_CONDUCT.md",
-    "count": 1,
-    "uniques": 1
+    "count": 2,
+    "uniques": 2
   },
   {
-    "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaro-business-card/blob/main/README.md",
-    "title": "/blob/main/README.md",
+    "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaro-business-card/blob/main/CITATION.cff",
+    "title": "/blob/main/CITATION.cff",
     "count": 1,
     "uniques": 1
   },
@@ -50,6 +44,12 @@
   {
     "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaro-business-card/graphs/contributors",
     "title": "/graphs/contributors",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaro-business-card/pulls",
+    "title": "/pulls",
     "count": 1,
     "uniques": 1
   }
