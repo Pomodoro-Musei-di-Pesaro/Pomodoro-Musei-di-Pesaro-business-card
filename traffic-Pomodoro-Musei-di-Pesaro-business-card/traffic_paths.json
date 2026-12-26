@@ -18,6 +18,12 @@
     "uniques": 2
   },
   {
+    "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaro-business-card/compare",
+    "title": "/compare",
+    "count": 2,
+    "uniques": 2
+  },
+  {
     "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaro-business-card/labels",
     "title": "/labels",
     "count": 2,
@@ -32,12 +38,6 @@
   {
     "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaro-business-card/blob/main/README.md",
     "title": "/blob/main/README.md",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaro-business-card/compare",
-    "title": "/compare",
     "count": 1,
     "uniques": 1
   },
